@@ -1,6 +1,6 @@
 ### Hey there, I'm Achilleas 
 
-Recent graduate (M.Sc., Product and Systems Design Engineering, University of the Aegean), building full-stack web apps with TypeScript, React/Vue and PostgreSQL. Looking for a junior full-stack, frontend or QA automation role in Warsaw or remote.
+Recent graduate (M.Sc., Product and Systems Design Engineering, University of the Aegean), building full-stack web apps with TypeScript, React/Vue and PostgreSQL. Looking for a role in Warsaw
 
 ### Stack
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
